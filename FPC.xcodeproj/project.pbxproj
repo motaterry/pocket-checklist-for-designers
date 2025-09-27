@@ -1,0 +1,544 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A1000001000000000000001A /* FPCApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000001000000000000001B /* FPCApp.swift */; };
+		A1000001000000000000002A /* MenuBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000001000000000000002B /* MenuBarController.swift */; };
+		A1000001000000000000003A /* FloatingPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000001000000000000003B /* FloatingPanel.swift */; };
+		A1000001000000000000004A /* ChecklistModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000001000000000000004B /* ChecklistModel.swift */; };
+		A1000001000000000000005A /* ChecklistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000001000000000000005B /* ChecklistView.swift */; };
+		A1000001000000000000006A /* WindowFrameStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000001000000000000006B /* WindowFrameStore.swift */; };
+		A1000001000000000000007A /* Storage.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000001000000000000007B /* Storage.swift */; };
+		A1000001000000000000008A /* OCREngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000001000000000000008B /* OCREngine.swift */; };
+		A1000001000000000000009A /* RegionSelector.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000001000000000000009B /* RegionSelector.swift */; };
+		A100000100000000000000AA /* default.json in Resources */ = {isa = PBXBuildFile; fileRef = A100000100000000000000AB /* default.json */; };
+		A100000100000000000000AC /* HotkeyBinding.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000100000000000000AD /* HotkeyBinding.swift */; };
+		A100000100000000000000AE /* KeyboardShortcuts in Frameworks */ = {isa = PBXBuildFile; productRef = A100000100000000000000AF /* KeyboardShortcuts */; };
+		A100000100000000000000BA /* ChecklistModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000100000000000000BB /* ChecklistModelTests.swift */; };
+		A100000100000000000000CA /* StorageTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000100000000000000CB /* StorageTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A100000100000000000000DA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A100000100000000000000EA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A100000100000000000000FA;
+			remoteInfo = FPC;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A1000001000000000000001B /* FPCApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FPCApp.swift; sourceTree = "<group>"; };
+		A1000001000000000000002B /* MenuBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarController.swift; sourceTree = "<group>"; };
+		A1000001000000000000003B /* FloatingPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatingPanel.swift; sourceTree = "<group>"; };
+		A1000001000000000000004B /* ChecklistModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChecklistModel.swift; sourceTree = "<group>"; };
+		A1000001000000000000005B /* ChecklistView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChecklistView.swift; sourceTree = "<group>"; };
+		A1000001000000000000006B /* WindowFrameStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowFrameStore.swift; sourceTree = "<group>"; };
+		A1000001000000000000007B /* Storage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Storage.swift; sourceTree = "<group>"; };
+		A1000001000000000000008B /* OCREngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCREngine.swift; sourceTree = "<group>"; };
+		A1000001000000000000009B /* RegionSelector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegionSelector.swift; sourceTree = "<group>"; };
+		A100000100000000000000AB /* default.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = default.json; sourceTree = "<group>"; };
+		A100000100000000000000AD /* HotkeyBinding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyBinding.swift; sourceTree = "<group>"; };
+		A100000100000000000000BB /* ChecklistModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChecklistModelTests.swift; sourceTree = "<group>"; };
+		A100000100000000000000CB /* StorageTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageTests.swift; sourceTree = "<group>"; };
+		A100000100000000000000DB /* FPC.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FPC.entitlements; sourceTree = "<group>"; };
+		A100000100000000000000FB /* FPC.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FPC.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A100000100000000000001CB /* FPCTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FPCTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A100000100000000000001DB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A100000100000000000000AE /* KeyboardShortcuts in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A100000100000000000001EB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A100000100000000000001FB /* FPC */ = {
+			isa = PBXGroup;
+			children = (
+				A100000100000000000002CB /* FPC */,
+				A100000100000000000002DB /* FPCTests */,
+				A100000100000000000002EB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A100000100000000000002CB /* FPC */ = {
+			isa = PBXGroup;
+			children = (
+				A1000001000000000000001B /* FPCApp.swift */,
+				A1000001000000000000002B /* MenuBarController.swift */,
+				A1000001000000000000003B /* FloatingPanel.swift */,
+				A1000001000000000000004B /* ChecklistModel.swift */,
+				A1000001000000000000005B /* ChecklistView.swift */,
+				A1000001000000000000006B /* WindowFrameStore.swift */,
+				A1000001000000000000007B /* Storage.swift */,
+				A100000100000000000000AD /* HotkeyBinding.swift */,
+				A100000100000000000002FB /* OCR */,
+				A100000100000000000003CB /* Resources */,
+				A100000100000000000000DB /* FPC.entitlements */,
+			);
+			path = "app/FPC/FPC";
+			sourceTree = SOURCE_ROOT;
+		};
+		A100000100000000000002FB /* OCR */ = {
+			isa = PBXGroup;
+			children = (
+				A1000001000000000000008B /* OCREngine.swift */,
+				A1000001000000000000009B /* RegionSelector.swift */,
+			);
+			path = OCR;
+			sourceTree = "<group>";
+		};
+		A100000100000000000003CB /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A100000100000000000003DB /* Templates */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A100000100000000000003DB /* Templates */ = {
+			isa = PBXGroup;
+			children = (
+				A100000100000000000000AB /* default.json */,
+			);
+			path = Templates;
+			sourceTree = "<group>";
+		};
+		A100000100000000000002DB /* FPCTests */ = {
+			isa = PBXGroup;
+			children = (
+				A100000100000000000000BB /* ChecklistModelTests.swift */,
+				A100000100000000000000CB /* StorageTests.swift */,
+			);
+			path = "app/FPC/FPCTests";
+			sourceTree = SOURCE_ROOT;
+		};
+		A100000100000000000002EB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A100000100000000000000FB /* FPC.app */,
+				A100000100000000000001CB /* FPCTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A100000100000000000000FA /* FPC */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A100000100000000000003EB /* Build configuration list for PBXNativeTarget "FPC" */;
+			buildPhases = (
+				A100000100000000000003FB /* Sources */,
+				A100000100000000000001DB /* Frameworks */,
+				A100000100000000000004CB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FPC;
+			packageProductDependencies = (
+				A100000100000000000000AF /* KeyboardShortcuts */,
+			);
+			productName = FPC;
+			productReference = A100000100000000000000FB /* FPC.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A100000100000000000001CA /* FPCTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A100000100000000000004DB /* Build configuration list for PBXNativeTarget "FPCTests" */;
+			buildPhases = (
+				A100000100000000000004EB /* Sources */,
+				A100000100000000000001EB /* Frameworks */,
+				A100000100000000000004FB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A100000100000000000005CB /* PBXTargetDependency */,
+			);
+			name = FPCTests;
+			productName = FPCTests;
+			productReference = A100000100000000000001CB /* FPCTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A100000100000000000000EA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A100000100000000000000FA = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					A100000100000000000001CA = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = A100000100000000000000FA;
+					};
+				};
+			};
+			buildConfigurationList = A100000100000000000005DB /* Build configuration list for PBXProject "FPC" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A100000100000000000001FB;
+			packageReferences = (
+				A100000100000000000007CB /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */,
+			);
+			productRefGroup = A100000100000000000002EB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A100000100000000000000FA /* FPC */,
+				A100000100000000000001CA /* FPCTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A100000100000000000004CB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A100000100000000000000AA /* default.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A100000100000000000004FB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A100000100000000000003FB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000001000000000000001A /* FPCApp.swift in Sources */,
+				A1000001000000000000002A /* MenuBarController.swift in Sources */,
+				A1000001000000000000003A /* FloatingPanel.swift in Sources */,
+				A1000001000000000000004A /* ChecklistModel.swift in Sources */,
+				A1000001000000000000005A /* ChecklistView.swift in Sources */,
+				A1000001000000000000006A /* WindowFrameStore.swift in Sources */,
+				A1000001000000000000007A /* Storage.swift in Sources */,
+				A100000100000000000000AC /* HotkeyBinding.swift in Sources */,
+				A1000001000000000000008A /* OCREngine.swift in Sources */,
+				A1000001000000000000009A /* RegionSelector.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A100000100000000000004EB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A100000100000000000000BA /* ChecklistModelTests.swift in Sources */,
+				A100000100000000000000CA /* StorageTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A100000100000000000005CB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A100000100000000000000FA /* FPC */;
+			targetProxy = A100000100000000000000DA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A100000100000000000005EB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A100000100000000000005FB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		A100000100000000000006CB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "app/FPC/FPC.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.floatingpocketchecklist.FPC;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A100000100000000000006DB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "app/FPC/FPC.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.floatingpocketchecklist.FPC;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A100000100000000000006EB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.floatingpocketchecklist.FPCTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FPC.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FPC";
+			};
+			name = Debug;
+		};
+		A100000100000000000006FB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.floatingpocketchecklist.FPCTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FPC.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FPC";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A100000100000000000005DB /* Build configuration list for PBXProject "FPC" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A100000100000000000005EB /* Debug */,
+				A100000100000000000005FB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A100000100000000000003EB /* Build configuration list for PBXNativeTarget "FPC" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A100000100000000000006CB /* Debug */,
+				A100000100000000000006DB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A100000100000000000004DB /* Build configuration list for PBXNativeTarget "FPCTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A100000100000000000006EB /* Debug */,
+				A100000100000000000006FB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A100000100000000000007CB /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/sindresorhus/KeyboardShortcuts";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A100000100000000000000AF /* KeyboardShortcuts */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A100000100000000000007CB /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */;
+			productName = KeyboardShortcuts;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A100000100000000000000EA /* Project object */;
+}

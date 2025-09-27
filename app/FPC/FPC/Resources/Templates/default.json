@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "profiles": {
+    "new_feature": {
+      "name": "New Feature",
+      "keywords": ["tooltip", "empty state", "loading", "error", "aria", "tab order"],
+      "items": [
+        {
+          "id": "550e8400-e29b-41d4-a716-446655440001",
+          "label": "states: empty, loading, error",
+          "checked": false,
+          "requires": ["empty state", "loading", "error"]
+        },
+        {
+          "id": "550e8400-e29b-41d4-a716-446655440002",
+          "label": "tooltip / inline help",
+          "checked": false,
+          "requires": ["tooltip"]
+        },
+        {
+          "id": "550e8400-e29b-41d4-a716-446655440003",
+          "label": "focus order + keyboard paths",
+          "checked": false,
+          "requires": ["tab order", "aria"]
+        }
+      ]
+    },
+    "existing_feature": {
+      "name": "Existing Feature",
+      "keywords": ["regression", "copy", "i18n", "overflow"],
+      "items": [
+        {
+          "id": "550e8400-e29b-41d4-a716-446655440004",
+          "label": "check regressions in impacted views",
+          "checked": false,
+          "requires": ["regression"]
+        },
+        {
+          "id": "550e8400-e29b-41d4-a716-446655440005",
+          "label": "i18n/overflow (truncation, long strings)",
+          "checked": false,
+          "requires": ["i18n", "overflow"]
+        }
+      ]
+    },
+    "handoff": {
+      "name": "Handoff",
+      "keywords": ["empty state", "error state", "loading", "copy", "metrics"],
+      "items": [
+        {
+          "id": "550e8400-e29b-41d4-a716-446655440006",
+          "label": "dev notes: states, copy, metrics, edge cases",
+          "checked": false,
+          "requires": ["empty state", "error state", "loading", "copy", "metrics"]
+        },
+        {
+          "id": "550e8400-e29b-41d4-a716-446655440007",
+          "label": "assets exported + naming ok",
+          "checked": false,
+          "requires": []
+        }
+      ]
+    }
+  }
+}
